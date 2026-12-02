@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="VectorOps Retrieval Fabric">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg5)" />
+  <rect x="48" y="42" width="265" height="32" rx="16" fill="#ffffff" stroke="#0071e3" stroke-opacity="0.25" />
+  <text x="66" y="63" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0071e3">HYBRID RAG · RBAC SAFE</text>
+  <g stroke="#0071e3" stroke-opacity="0.35" stroke-width="1.8">
+    <line x1="180" y1="220" x2="360" y2="170" />
+    <line x1="180" y1="220" x2="360" y2="300" />
+    <line x1="360" y1="170" x2="580" y2="235" />
+    <line x1="360" y1="300" x2="580" y2="235" />
+  </g>
+  <circle cx="180" cy="220" r="56" fill="#ffffff" stroke="#0071e3" stroke-width="2" />
+  <text x="180" y="216" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">Query</text>
+  <text x="180" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#0071e3">RBAC Filter</text>
+
+  <rect x="300" y="132" width="180" height="72" rx="16" fill="#ffffff" stroke="#1d1d1f" stroke-opacity="0.08" />
+  <text x="322" y="164" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">pgvector HNSW</text>
+  <text x="322" y="185" font-family="JetBrains Mono, monospace" font-size="11" fill="#6e6e73">Dense Semantic</text>
+
+  <rect x="300" y="266" width="180" height="72" rx="16" fill="#ffffff" stroke="#1d1d1f" stroke-opacity="0.08" />
+  <text x="322" y="298" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">BM25 Lexical</text>
+  <text x="322" y="319" font-family="JetBrains Mono, monospace" font-size="11" fill="#6e6e73">Exact Runbook IDs</text>
+
+  <rect x="536" y="186" width="186" height="98" rx="20" fill="#1d1d1f" />
+  <text x="562" y="228" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700" fill="#ffffff">RRF Rerank</text>
+  <text x="562" y="254" font-family="JetBrains Mono, monospace" font-size="12" fill="#38bdf8">Recall@10: 94.2%</text>
+</svg>

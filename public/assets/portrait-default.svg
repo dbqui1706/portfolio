@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Studio portrait of Backend and Systems Architect">
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f5f5f7" />
+      <stop offset="100%" stop-color="#e8e8ed" />
+    </radialGradient>
+    <radialGradient id="studioHalo" cx="50%" cy="42%" r="38%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#f5f5f7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="skinGrad" x1="35%" y1="15%" x2="70%" y2="90%">
+      <stop offset="0%" stop-color="#f5d5be" />
+      <stop offset="55%" stop-color="#e8be9e" />
+      <stop offset="100%" stop-color="#d7a483" />
+    </linearGradient>
+    <linearGradient id="neckGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#cfa07f" />
+      <stop offset="45%" stop-color="#dfaf8f" />
+      <stop offset="100%" stop-color="#e8be9e" />
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#2c2e35" />
+      <stop offset="50%" stop-color="#1d1d1f" />
+      <stop offset="100%" stop-color="#121316" />
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#31333a" />
+      <stop offset="45%" stop-color="#1f2126" />
+      <stop offset="100%" stop-color="#141519" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#eef0f5" />
+      <stop offset="100%" stop-color="#d4d8e2" />
+    </linearGradient>
+    <linearGradient id="lensSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1d1d1f" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <!-- Warm Apple studio backdrop -->
+  <rect width="600" height="600" fill="url(#studioBg)" />
+  <circle cx="300" cy="260" r="240" fill="url(#studioHalo)" />
+
+  <!-- Subtle architectural studio light rings -->
+  <circle cx="300" cy="300" r="255" fill="none" stroke="#1d1d1f" stroke-opacity="0.04" stroke-width="1" />
+  <circle cx="300" cy="300" r="215" fill="none" stroke="#1d1d1f" stroke-opacity="0.03" stroke-width="1" />
+
+  <!-- Subject Group -->
+  <g filter="url(#softShadow)">
+    <!-- Shoulders & Minimalist Tailored Dark Crewneck/Jacket -->
+    <path d="M108 600 C118 485, 165 440, 232 422 L368 422 C435 440, 482 485, 492 600 Z" fill="url(#jacketGrad)" />
+    <!-- Subtle shoulder light rim -->
+    <path d="M126 555 C140 482, 180 446, 232 428" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M474 555 C460 482, 420 446, 368 428" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Crisp collar & inner light tee -->
+    <path d="M238 422 C254 468, 278 492, 300 492 C322 492, 346 468, 362 422 L340 412 L260 412 Z" fill="url(#shirtGrad)" />
+    <path d="M232 422 L268 498 L300 484 L332 498 L368 422" fill="none" stroke="#2c2e36" stroke-width="6" stroke-linejoin="round" />
+
+    <!-- Neck -->
+    <path d="M262 350 L262 430 C262 454, 338 454, 338 430 L338 350 Z" fill="url(#neckGrad)" />
+    <!-- Chin shadow on neck -->
+    <ellipse cx="300" cy="378" rx="37" ry="18" fill="#b48162" fill-opacity="0.35" />
+
+    <!-- Ears -->
+    <ellipse cx="206" cy="274" rx="14" ry="26" fill="#dfb190" />
+    <path d="M204 262 C200 270, 200 280, 205 288" fill="none" stroke="#bf8c6c" stroke-width="2.5" stroke-linecap="round" />
+    <ellipse cx="394" cy="274" rx="14" ry="26" fill="#d9a887" />
+    <path d="M396 262 C400 270, 400 280, 395 288" fill="none" stroke="#b98565" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Head / Face contour -->
+    <path d="M210 245 C210 165, 250 132, 300 132 C350 132, 390 165, 390 245 C390 318, 354 378, 300 378 C246 378, 210 318, 210 245 Z" fill="url(#skinGrad)" />
+
+    <!-- Soft studio cheekbone highlight -->
+    <ellipse cx="255" cy="288" rx="22" ry="11" fill="#ffffff" fill-opacity="0.16" />
+    <ellipse cx="345" cy="288" rx="22" ry="11" fill="#ffffff" fill-opacity="0.1" />
+
+    <!-- Modern styled hair -->
+    <path d="M204 252 C196 190, 214 134, 266 116 C312 100, 368 114, 388 156 C402 184, 398 225, 394 252 C386 226, 382 198, 368 184 C346 162, 294 176, 256 174 C232 173, 216 202, 212 248 Z" fill="url(#hairGrad)" />
+    <!-- Subtle hair volume highlight -->
+    <path d="M244 136 C284 120, 336 124, 366 146" fill="none" stroke="#484b56" stroke-width="4" stroke-linecap="round" stroke-opacity="0.55" />
+
+    <!-- Eyebrows -->
+    <path d="M236 236 Q259 227 281 235" fill="none" stroke="#222328" stroke-width="5.5" stroke-linecap="round" />
+    <path d="M319 235 Q341 227 364 236" fill="none" stroke="#222328" stroke-width="5.5" stroke-linecap="round" />
+
+    <!-- Eyes -->
+    <g>
+      <ellipse cx="259" cy="260" rx="14" ry="8.5" fill="#ffffff" />
+      <circle cx="260" cy="260" r="6.2" fill="#23252c" />
+      <circle cx="262" cy="258" r="2" fill="#ffffff" />
+      <path d="M244 258 Q259 249 274 259" fill="none" stroke="#1d1d1f" stroke-width="2.5" stroke-linecap="round" />
+
+      <ellipse cx="341" cy="260" rx="14" ry="8.5" fill="#ffffff" />
+      <circle cx="340" cy="260" r="6.2" fill="#23252c" />
+      <circle cx="342" cy="258" r="2" fill="#ffffff" />
+      <path d="M326 259 Q341 249 356 258" fill="none" stroke="#1d1d1f" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Minimalist Titanium Glasses -->
+    <g>
+      <rect x="230" y="242" width="58" height="38" rx="13" fill="url(#lensSheen)" stroke="#2c2e36" stroke-width="3.2" />
+      <rect x="312" y="242" width="58" height="38" rx="13" fill="url(#lensSheen)" stroke="#2c2e36" stroke-width="3.2" />
+      <path d="M288 259 Q300 254 312 259" fill="none" stroke="#2c2e36" stroke-width="3" stroke-linecap="round" />
+      <line x1="210" y1="256" x2="230" y2="257" stroke="#2c2e36" stroke-width="3" />
+      <line x1="370" y1="257" x2="390" y2="256" stroke="#2c2e36" stroke-width="3" />
+    </g>
+
+    <!-- Nose -->
+    <path d="M300 258 L296 298 Q300 305 308 300" fill="none" stroke="#c08e6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Confident Warm Smile -->
+    <path d="M276 328 Q300 343 324 328" fill="none" stroke="#9e674d" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M289 337 Q300 341 311 337" fill="none" stroke="#c89575" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+</svg>

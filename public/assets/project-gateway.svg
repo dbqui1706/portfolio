@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Veritas Zero-Trust API Gateway">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f5f7" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg4)" />
+  <rect x="48" y="42" width="248" height="32" rx="16" fill="#ffffff" stroke="#0071e3" stroke-opacity="0.25" />
+  <text x="66" y="63" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0071e3">ZERO-TRUST EDGE · 0.7MS</text>
+  <rect x="118" y="128" width="564" height="248" rx="28" fill="#ffffff" stroke="#1d1d1f" stroke-opacity="0.08" />
+  <rect x="156" y="172" width="144" height="156" rx="18" fill="#f5f5f7" />
+  <text x="176" y="218" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#0071e3">01 · AUTH</text>
+  <text x="176" y="246" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#1d1d1f">OIDC / JWKS</text>
+  <text x="176" y="272" font-family="Inter, sans-serif" font-size="12" fill="#6e6e73">Auto Key Rotate</text>
+
+  <rect x="328" y="172" width="144" height="156" rx="18" fill="#1d1d1f" />
+  <text x="348" y="218" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#38bdf8">02 · QUOTA</text>
+  <text x="348" y="246" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Rate Limiter</text>
+  <text x="348" y="272" font-family="Inter, sans-serif" font-size="12" fill="#94a3b8">Redis Lua Window</text>
+
+  <rect x="500" y="172" width="144" height="156" rx="18" fill="#f5f5f7" />
+  <text x="520" y="218" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#0071e3">03 · AUDIT</text>
+  <text x="520" y="246" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#1d1d1f">Circuit Guard</text>
+  <text x="520" y="272" font-family="Inter, sans-serif" font-size="12" fill="#6e6e73">OTel Traces</text>
+</svg>

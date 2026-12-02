@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="PulseStream Ingestion Engine">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbfbfd" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0071e3" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg3)" />
+  <rect x="48" y="42" width="240" height="32" rx="16" fill="#ffffff" stroke="#0071e3" stroke-opacity="0.25" />
+  <text x="66" y="63" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#0071e3">1.2M EVENTS/SEC · RUST</text>
+
+  <rect x="64" y="116" width="672" height="290" rx="26" fill="#ffffff" stroke="#1d1d1f" stroke-opacity="0.08" />
+  <path d="M96 318 C170 290, 210 210, 290 225 C370 240, 415 165, 505 182 C580 196, 630 148, 704 162" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" />
+  <path d="M96 318 C170 290, 210 210, 290 225 C370 240, 415 165, 505 182 C580 196, 630 148, 704 162 L704 358 L96 358 Z" fill="#0ea5e9" fill-opacity="0.1" />
+  <text x="96" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="20" font-weight="700" fill="#1d1d1f">Tokio Zero-Copy Ring Buffer</text>
+  <text x="96" y="186" font-family="JetBrains Mono, monospace" font-size="12" fill="#6e6e73">Protobuf · zstd Batching · ClickHouse Columnar Sink</text>
+  <rect x="546" y="328" width="154" height="46" rx="14" fill="#1d1d1f" />
+  <text x="623" y="356" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#38bdf8">-46% COMPUTE</text>
+</svg>

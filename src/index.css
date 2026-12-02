@@ -1,0 +1,208 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Monochrome High-Contrast Apple Editorial — Warm Light (Default) */
+  --bg-canvas: #fbfbfd;
+  --bg-surface: #f5f5f7;
+  --bg-elevated: rgba(255, 255, 255, 0.92);
+  --bg-nav: rgba(251, 251, 253, 0.84);
+  --ink-primary: #050505;
+  --ink-secondary: #17191e;
+  --ink-muted: #626262;
+  --ink-subtle: #858585;
+  --hairline: rgba(5, 5, 5, 0.12);
+  --hairline-strong: rgba(5, 5, 5, 0.24);
+  --accent: #050505;
+  --accent-hover: #26262a;
+  --accent-soft: rgba(5, 5, 5, 0.06);
+  --card-shadow: 0 1px 2px rgba(5, 5, 5, 0.04);
+  --card-shadow-hover: 0 18px 38px -24px rgba(5, 5, 5, 0.16);
+}
+
+html.dark {
+  /* Monochrome High-Contrast Apple Editorial — Pure Obsidian Dark */
+  --bg-canvas: #0b0b0d;
+  --bg-surface: #141418;
+  --bg-elevated: rgba(23, 25, 30, 0.9);
+  --bg-nav: rgba(11, 11, 13, 0.84);
+  --ink-primary: #f4f4f4;
+  --ink-secondary: #d4d4d8;
+  --ink-muted: #a1a1aa;
+  --ink-subtle: #71717a;
+  --hairline: rgba(255, 255, 255, 0.12);
+  --hairline-strong: rgba(255, 255, 255, 0.24);
+  --accent: #f4f4f4;
+  --accent-hover: #d4d4d8;
+  --accent-soft: rgba(255, 255, 255, 0.08);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --card-shadow-hover: 0 20px 42px -20px rgba(0, 0, 0, 0.72);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    transition: background-color 0.28s ease, color 0.28s ease;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.035em;
+  }
+
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Tactile Swiss Editorial Paper Grain Overlay */
+.editorial-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.024;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+html.dark .editorial-grain {
+  opacity: 0.038;
+}
+
+/* Swiss Hairline Editorial Surface */
+.editorial-card {
+  background: var(--bg-elevated);
+  backdrop-filter: saturate(140%) blur(18px);
+  -webkit-backdrop-filter: saturate(140%) blur(18px);
+  border: 1px solid var(--hairline);
+  box-shadow: var(--card-shadow);
+}
+
+.editorial-card:hover {
+  border-color: var(--hairline-strong);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.apple-pill-nav {
+  background: var(--bg-nav);
+  backdrop-filter: saturate(160%) blur(24px);
+  -webkit-backdrop-filter: saturate(160%) blur(24px);
+  border: 1px solid var(--hairline);
+  box-shadow: 0 10px 28px -16px rgba(5, 5, 5, 0.14);
+}
+
+/* Subtle monochrome studio depth orbs */
+.ambient-orb {
+  position: fixed;
+  border-radius: 9999px;
+  pointer-events: none;
+  filter: blur(120px);
+  z-index: 0;
+  will-change: transform;
+}
+
+/* 3D Kinetic Card with crisp hairline & monochrome specular sheen */
+.kinetic-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.24s ease;
+}
+
+.kinetic-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.26s ease;
+  background: radial-gradient(
+    380px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(5, 5, 5, 0.045),
+    transparent 68%
+  );
+}
+
+html.dark .kinetic-card::after {
+  background: radial-gradient(
+    380px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(255, 255, 255, 0.06),
+    transparent 68%
+  );
+}
+
+.kinetic-card:hover::after {
+  opacity: 1;
+}
+
+/* Hairline section separator */
+.editorial-rule {
+  border-color: var(--hairline);
+}
+
+/* Clean hidden scrollbar utility for single-row horizontal scroll containers on narrow viewports */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes loaderProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-loader-bar {
+  transform-origin: left;
+  animation: loaderProgress 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cursorBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor {
+  animation: cursorBlink 1s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .kinetic-card {
+    transition: none;
+  }
+  .animate-loader-bar,
+  .animate-cursor {
+    animation: none;
+  }
+}

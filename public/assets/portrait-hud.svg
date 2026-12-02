@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Cybernetic Spatial HUD Hologram Portrait">
+  <defs>
+    <radialGradient id="hudBg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff" />
+      <stop offset="55%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </radialGradient>
+    <linearGradient id="holoBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#0ea5e9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0071e3" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="holoFace" x1="25%" y1="10%" x2="75%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#bae6fd" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="hudStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0071e3" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <pattern id="spatialGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0071e3" stroke-opacity="0.1" stroke-width="0.8" />
+    </pattern>
+    <pattern id="scanlines" width="600" height="6" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="600" y2="0" stroke="#0284c7" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+    <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Spatial Light Blueprint Backdrop -->
+  <rect width="600" height="600" fill="url(#hudBg)" />
+  <rect width="600" height="600" fill="url(#spatialGrid)" />
+
+  <!-- Concentric Precision Telemetry Rings -->
+  <g stroke="#0071e3" fill="none">
+    <circle cx="300" cy="275" r="240" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="10 8" />
+    <circle cx="300" cy="275" r="205" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="3 7" />
+    <circle cx="300" cy="275" r="168" stroke-opacity="0.16" stroke-width="1" />
+  </g>
+
+  <!-- Pixel-Aligned Hologram Silhouette & Wireframe Mesh -->
+  <g>
+    <!-- Shoulders Hologram Shell -->
+    <path d="M108 600 C118 485, 165 440, 232 422 L368 422 C435 440, 482 485, 492 600 Z" fill="url(#holoBody)" stroke="url(#hudStroke)" stroke-width="1.8" />
+    <!-- Distributed Systems Circuit Traces on Shoulders -->
+    <g stroke="#0071e3" stroke-opacity="0.45" stroke-width="1.3" fill="none">
+      <path d="M165 560 L195 495 L245 495 L268 530" />
+      <path d="M435 560 L405 495 L355 495 L332 530" />
+      <path d="M232 422 L268 498 L300 484 L332 498 L368 422" />
+      <circle cx="195" cy="495" r="3.5" fill="#0ea5e9" />
+      <circle cx="405" cy="495" r="3.5" fill="#0ea5e9" />
+      <circle cx="300" cy="484" r="4" fill="#0071e3" />
+    </g>
+
+    <!-- Neck Wireframe -->
+    <path d="M262 350 L262 430 C262 454, 338 454, 338 430 L338 350 Z" fill="#e0f2fe" fill-opacity="0.45" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.4" />
+    <line x1="262" y1="395" x2="338" y2="395" stroke="#0071e3" stroke-opacity="0.3" stroke-dasharray="4 4" />
+    <line x1="300" y1="360" x2="300" y2="446" stroke="#0071e3" stroke-opacity="0.35" />
+
+    <!-- Ears -->
+    <ellipse cx="206" cy="274" rx="14" ry="26" fill="#bae6fd" fill-opacity="0.35" stroke="#0284c7" stroke-width="1.5" />
+    <ellipse cx="394" cy="274" rx="14" ry="26" fill="#bae6fd" fill-opacity="0.35" stroke="#0284c7" stroke-width="1.5" />
+
+    <!-- Head / Face Hologram Contour -->
+    <path d="M210 245 C210 165, 250 132, 300 132 C350 132, 390 165, 390 245 C390 318, 354 378, 300 378 C246 378, 210 318, 210 245 Z" fill="url(#holoFace)" stroke="url(#hudStroke)" stroke-width="2" />
+
+    <!-- Facial Topology Wireframe Mesh -->
+    <g stroke="#0071e3" stroke-opacity="0.32" stroke-width="1" fill="none">
+      <path d="M300 132 L300 378" />
+      <path d="M214 260 L386 260" />
+      <path d="M225 205 L300 178 L375 205" />
+      <path d="M222 302 L300 318 L378 302" />
+      <path d="M259 260 L300 302 L341 260" />
+      <path d="M244 176 L259 260 L276 328 L300 378" />
+      <path d="M356 176 L341 260 L324 328 L300 378" />
+      <circle cx="300" cy="178" r="2.8" fill="#0071e3" />
+      <circle cx="300" cy="302" r="2.8" fill="#0071e3" />
+      <circle cx="222" cy="302" r="2.5" fill="#0ea5e9" />
+      <circle cx="378" cy="302" r="2.5" fill="#0ea5e9" />
+    </g>
+
+    <!-- Hair Blueprint Outline -->
+    <path d="M204 252 C196 190, 214 134, 266 116 C312 100, 368 114, 388 156 C402 184, 398 225, 394 252 C386 226, 382 198, 368 184 C346 162, 294 176, 256 174 C232 173, 216 202, 212 248 Z" fill="#0284c7" fill-opacity="0.18" stroke="#0071e3" stroke-width="1.8" />
+
+    <!-- Spatial AR Visor Glasses with Glowing Biometric Reticles -->
+    <g filter="url(#cyanGlow)">
+      <rect x="230" y="242" width="58" height="38" rx="13" fill="#0071e3" fill-opacity="0.14" stroke="#0071e3" stroke-width="2.6" />
+      <rect x="312" y="242" width="58" height="38" rx="13" fill="#0071e3" fill-opacity="0.14" stroke="#0071e3" stroke-width="2.6" />
+      <path d="M288 259 Q300 254 312 259" fill="none" stroke="#0071e3" stroke-width="2.4" />
+      <!-- Reticles -->
+      <circle cx="259" cy="260" r="10" fill="none" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 3" />
+      <circle cx="259" cy="260" r="3.5" fill="#0071e3" />
+      <circle cx="341" cy="260" r="10" fill="none" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 3" />
+      <circle cx="341" cy="260" r="3.5" fill="#0071e3" />
+    </g>
+
+    <!-- Nose & Smile Vector Lines -->
+    <path d="M300 258 L296 298 Q300 305 308 300" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" />
+    <path d="M276 328 Q300 343 324 328" fill="none" stroke="#0071e3" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+
+  <!-- Spatial Telemetry HUD Callouts -->
+  <g font-family="JetBrains Mono, monospace" font-size="11" fill="#0071e3" font-weight="600">
+    <!-- Top Left Bracket -->
+    <path d="M78 130 L78 106 L104 106" fill="none" stroke="#0071e3" stroke-width="2" />
+    <text x="88" y="124" opacity="0.88">SYS.ARCH // v4.2</text>
+
+    <!-- Top Right Bracket -->
+    <path d="M522 130 L522 106 L496 106" fill="none" stroke="#0071e3" stroke-width="2" />
+    <text x="415" y="124" opacity="0.88">SLA 99.99%</text>
+
+    <!-- Lower Telemetry Callout Lines -->
+    <path d="M398 258 L446 232 L512 232" fill="none" stroke="#0ea5e9" stroke-width="1.3" />
+    <circle cx="398" cy="258" r="3" fill="#0ea5e9" />
+    <text x="448" y="224" font-size="10" opacity="0.85">MESH: ACTIVE</text>
+
+    <path d="M202 318 L152 344 L86 344" fill="none" stroke="#0ea5e9" stroke-width="1.3" />
+    <circle cx="202" cy="318" r="3" fill="#0ea5e9" />
+    <text x="86" y="336" font-size="10" opacity="0.85">P99 &lt; 8.4MS</text>
+  </g>
+
+  <!-- Subtle Hologram Scanline Overlay -->
+  <rect width="600" height="600" fill="url(#scanlines)" />
+</svg>
