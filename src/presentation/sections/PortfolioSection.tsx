@@ -45,7 +45,7 @@ interface PortfolioSectionProps {
 const TABS: Array<{ key: PortfolioTabKey; label: string }> = [
   { key: 'projects', label: 'Projects' },
   { key: 'skills-practice', label: 'Skills in Practice' },
-  { key: 'certificates', label: 'Certificates' },
+  { key: 'certificates', label: 'Publications' },
   { key: 'achievements', label: 'Achievements' },
 ];
 
@@ -282,7 +282,7 @@ export function PortfolioSection({
                         rel="noreferrer"
                         className="inline-flex items-center gap-2 rounded-full bg-[var(--ink-primary)] px-6 py-3 text-sm font-semibold text-[var(--bg-canvas)] transition-opacity hover:opacity-90"
                       >
-                        <span>Visit Live Architecture</span>
+                        <span>Visit Live Reference</span>
                         <ExternalLink className="h-4 w-4" />
                       </a>
                     )}
@@ -517,7 +517,7 @@ export function PortfolioSection({
           <div>
             <div className="mb-4 flex items-center justify-between">
               <h3 className="font-mono-tech text-xs font-semibold tracking-wider text-[var(--ink-muted)] uppercase">
-                Core Systems &amp; Infrastructure Matrix
+                Core AI, Backend &amp; DevOps Matrix
               </h3>
               <span className="font-mono-tech text-xs text-[var(--ink-subtle)]">
                 {techStack.length} technologies
@@ -547,9 +547,9 @@ export function PortfolioSection({
         </div>
       )}
 
-      {/* TAB 3: CERTIFICATES */}
+      {/* TAB 3: PUBLICATIONS & CREDENTIALS */}
       {activeTab === 'certificates' && (
-        <div role="tabpanel" aria-label="Certificates" className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div role="tabpanel" aria-label="Publications" className="grid grid-cols-1 gap-5 md:grid-cols-2">
           {certificates.map((cert) => (
             <TiltCard key={cert.id} maxTiltDeg={3} className="flex flex-col justify-between p-6">
               <div>
@@ -571,18 +571,20 @@ export function PortfolioSection({
 
               <div className="mt-6 flex items-center justify-between border-t editorial-rule pt-4">
                 <span className="font-mono-tech text-xs text-[var(--ink-subtle)]">
-                  ID: {cert.credentialId}
+                  REF: {cert.credentialId}
                 </span>
-                <a
-                  href={cert.verifyUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  onClick={() => audioService.play('click')}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--ink-primary)] hover:underline"
-                >
-                  <span>Verify Credential</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
+                {cert.verifyUrl && (
+                  <a
+                    href={cert.verifyUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={() => audioService.play('click')}
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--ink-primary)] hover:underline"
+                  >
+                    <span>View Reference</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                )}
               </div>
             </TiltCard>
           ))}

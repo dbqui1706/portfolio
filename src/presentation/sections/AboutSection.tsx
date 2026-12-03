@@ -17,12 +17,12 @@ export function AboutSection({ profile }: AboutSectionProps) {
 
   const facts = [
     {
-      label: 'Location',
-      value: profile.location,
+      label: 'Current Role',
+      value: 'Full In Vietnam · ERP & AI Digital Transformation',
     },
     {
-      label: 'Experience',
-      value: '8+ Years · High-Throughput Production',
+      label: 'Education & Research',
+      value: 'Nong Lam Univ · GPA 3.31 · 10/10 Thesis',
     },
     {
       label: 'Primary Focus',
@@ -64,7 +64,7 @@ export function AboutSection({ profile }: AboutSectionProps) {
             <div className="aspect-[4/5] w-full overflow-hidden">
               <img
                 src={profile.portraitHudUrl}
-                alt={`${fullName} — Principal Backend and Cloud Architect`}
+                alt={`${fullName} — AI Engineer, Backend and DevOps`}
                 className="h-full w-full object-cover object-center grayscale-[15%] contrast-[1.03] transition-transform duration-700 ease-out hover:scale-[1.02] hover:grayscale-0"
               />
             </div>
@@ -72,7 +72,7 @@ export function AboutSection({ profile }: AboutSectionProps) {
 
           <figcaption className="mt-4 flex flex-col gap-1 border-t editorial-rule pt-3.5 sm:flex-row sm:items-baseline sm:justify-between">
             <span className="text-xs font-semibold text-[var(--ink-primary)]">
-              {fullName} — Principal Backend &amp; Cloud Architect
+              {fullName} — AI Engineer · ERP &amp; DevOps
             </span>
             <span className="font-mono-tech text-[11px] text-[var(--ink-muted)]">
               {profile.location}

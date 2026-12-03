@@ -20,7 +20,7 @@ export function Footer({ brandMark, fullName }: FooterProps) {
         </span>
 
         <p className="text-center font-mono-tech text-xs text-[#a1a1aa]">
-          © {new Date().getFullYear()} {fullName} · Backend, Cloud &amp; Systems Architecture.
+          © {new Date().getFullYear()} {fullName} · AI Engineering, Backend &amp; DevOps.
         </p>
 
         <a

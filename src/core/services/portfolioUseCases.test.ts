@@ -19,11 +19,11 @@ describe('PortfolioUseCases (IoC isolation)', () => {
 
     const categories = useCases.getProjectCategories();
     expect(categories[0]).toBe('All');
-    expect(categories).toContain('Distributed Systems');
+    expect(categories).toContain('AI & LLMs');
 
-    const distributed = useCases.filterProjectsByCategory('Distributed Systems');
-    expect(distributed.length).toBeGreaterThan(0);
-    expect(distributed.every((p) => p.category === 'Distributed Systems')).toBe(true);
+    const aiLlmProjects = useCases.filterProjectsByCategory('AI & LLMs');
+    expect(aiLlmProjects.length).toBeGreaterThan(0);
+    expect(aiLlmProjects.every((p) => p.category === 'AI & LLMs')).toBe(true);
   });
 
   it('does not invoke contact gateway when validation fails', async () => {

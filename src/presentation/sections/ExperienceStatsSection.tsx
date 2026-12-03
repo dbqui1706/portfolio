@@ -102,7 +102,7 @@ export function ExperienceStatsSection({
         </div>
 
         <p className="font-mono-tech text-xs text-[var(--ink-muted)]">
-          2016 — Present · Production Verified
+          2021 — Present · AI, ERP &amp; Infrastructure
         </p>
       </div>
 

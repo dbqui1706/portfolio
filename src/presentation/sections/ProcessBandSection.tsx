@@ -19,16 +19,16 @@ export function ProcessBandSection({ steps }: ProcessBandSectionProps) {
         <div className="flex flex-col justify-between gap-6 border-b border-white/12 pb-10 lg:flex-row lg:items-end">
           <div>
             <span className="font-mono-tech text-xs font-medium tracking-[0.2em] text-[#a1a1aa] uppercase">
-              02 // Architecture Process
+              02 // Engineering Process
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#f4f4f4] sm:text-5xl">
               How systems ship.{' '}
-              <span className="text-[#858585]">From invariant to production.</span>
+              <span className="text-[#858585]">From research to self-hosted scale.</span>
             </h2>
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-[#a1a1aa]">
-            Every distributed platform follows four disciplined gates — eliminating ambiguity before infrastructure is provisioned.
+            Every AI pipeline, ERP backend, and DevOps deployment follows four disciplined gates — aligning business requirements with open-source engineering.
           </p>
         </div>
 
