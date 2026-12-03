@@ -76,6 +76,8 @@ export interface ArchitectProfile {
   hudMetrics: Array<{ label: string; value: string }>;
   portraitDefaultUrl: string;
   portraitHudUrl: string;
+  resumeUrl?: string;
+  resumeFileName?: string;
   availabilityLabel: string;
   location: string;
   timezoneLabel: string;

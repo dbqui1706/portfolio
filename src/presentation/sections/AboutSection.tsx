@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import { useAppServices } from '../../app/ServiceContext';
 import type { ArchitectProfile } from '../../core/types/portfolio';
 
@@ -115,13 +115,27 @@ export function AboutSection({ profile }: AboutSectionProps) {
             ))}
           </dl>
 
-          {/* Clean Monochrome Navigation Actions */}
-          <div className="mt-10 flex flex-wrap items-center gap-3.5 border-t editorial-rule pt-8">
+          {/* Clean Monochrome Navigation & Resume Actions */}
+          <div className="mt-10 flex flex-wrap items-center gap-3 border-t editorial-rule pt-8">
+            {profile.resumeUrl && (
+              <a
+                href={profile.resumeUrl}
+                download={profile.resumeFileName}
+                data-testid="download-resume-btn"
+                onClick={() => audioService.play('click')}
+                onMouseEnter={() => audioService.play('hover')}
+                className="group inline-flex items-center gap-2 rounded-full bg-[var(--ink-primary)] px-6 py-3 text-sm font-semibold text-[var(--bg-canvas)] transition-all duration-200 hover:opacity-90"
+              >
+                <Download className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+                <span>Download Resume</span>
+              </a>
+            )}
+
             <a
               href="#portfolio"
               onClick={() => audioService.play('click')}
               onMouseEnter={() => audioService.play('hover')}
-              className="group inline-flex items-center gap-2 rounded-full bg-[var(--ink-primary)] px-6 py-3 text-sm font-semibold text-[var(--bg-canvas)] transition-all duration-200 hover:opacity-90"
+              className="group inline-flex items-center gap-2 rounded-full border border-[var(--hairline-strong)] bg-transparent px-6 py-3 text-sm font-semibold text-[var(--ink-primary)] transition-colors duration-200 hover:border-[var(--ink-primary)] hover:bg-[var(--bg-surface)]"
             >
               <span>Explore Work</span>
               <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -131,7 +145,7 @@ export function AboutSection({ profile }: AboutSectionProps) {
               href="#contact"
               onClick={() => audioService.play('click')}
               onMouseEnter={() => audioService.play('hover')}
-              className="inline-flex items-center gap-2 rounded-full border border-[var(--hairline-strong)] bg-transparent px-6 py-3 text-sm font-semibold text-[var(--ink-primary)] transition-colors duration-200 hover:border-[var(--ink-primary)] hover:bg-[var(--bg-surface)]"
+              className="inline-flex items-center gap-1.5 rounded-full px-3 py-3 text-sm font-semibold text-[var(--ink-muted)] transition-colors duration-200 hover:text-[var(--ink-primary)]"
             >
               <span>Get in Touch</span>
             </a>

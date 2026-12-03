@@ -43,6 +43,8 @@ export const PORTFOLIO_CONFIG: PortfolioData = {
     ],
     portraitDefaultUrl: assetUrl('assets/portrait-lanyard.jpg'),
     portraitHudUrl: assetUrl('assets/portrait-about.jpg'),
+    resumeUrl: assetUrl('assets/Qui_Dang_AI_Engineer_Resume.pdf'),
+    resumeFileName: 'Qui_Dang_AI_Engineer_Resume.pdf',
     availabilityLabel: 'AI Engineer · Open to Impactful Engineering Roles',
     location: 'Ho Chi Minh City',
     timezoneLabel: 'Ho Chi Minh City · GMT+7',
